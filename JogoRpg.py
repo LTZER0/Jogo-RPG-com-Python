@@ -84,6 +84,7 @@ elif classe == 'guerreiro':
     mana_max -= random.randint(1, 6)
     dano += random.randint(1, 6)
 else:
+    classe = 'via'
     print("Classe desconhecida! Você é apenas um viajante comum.")
 
 # Correcoes de segurança
